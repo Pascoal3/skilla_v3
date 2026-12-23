@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8">
+<title>Skilla Admin, Visão Geral</title>
+<meta name="hz:slide-selector" content="[data-canvas-width]">
+<meta name="hz:canvas-width" content="1440">
+<meta name="hz:canvas-height" content="2440">
+<style>
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+body{margin:0;background:#FAFAF9}
+a{color:#0A0A0A}a:hover{color:#44403C}
+.app{container:app / inline-size;position:relative;min-height:100%;background:#FAFAF9;color:#0A0A0A;font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.4}
+.app *{box-sizing:border-box}
+.app h1,.app h2,.app h3,.app p{margin:0}
+.app button,.app input{font-family:inherit;color:inherit}
+.app button{cursor:pointer}
+.app button:focus-visible{outline:2px solid #0A0A0A;outline-offset:2px}
+.num{font-variant-numeric:tabular-nums}
+.ell{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ic{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ic16{width:16px;height:16px}
+.shell{display:flex;align-items:stretch}
+.side{width:240px;flex:none;background:#FFF;border-right:1px solid #E7E5E4}
+.sidein{position:sticky;top:0;height:100vh;max-height:100%;display:flex;flex-direction:column}
+.logo{height:64px;display:flex;align-items:center;padding:0 24px;font-size:18px;font-weight:700;letter-spacing:-0.02em;border-bottom:1px solid #E7E5E4}
+.logo .short{display:none}
+.nav{display:flex;flex-direction:column;gap:4px;padding:16px 12px}
+.navb{position:relative;display:flex;align-items:center;gap:12px;height:40px;width:100%;padding:0 12px;border:0;border-radius:8px;background:transparent;font-size:14px;font-weight:500;text-align:left;color:#57534E}
+.app .navb{color:#57534E}
+.navb:hover{background:#FAFAF9}
+.app .navb.on{background:#FAFAF9;color:#0A0A0A;font-weight:600}
+.navb.on::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:3px;border-radius:2px;background:#D4FF00}
+.navb .lbl{flex:1}
+.badge{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 6px;border-radius:6px;background:#0A0A0A;color:#D4FF00;font-size:12px;font-weight:600;line-height:1}
+.me{margin-top:auto;display:flex;align-items:center;gap:12px;padding:16px;border-top:1px solid #E7E5E4}
+.av{width:32px;height:32px;flex:none;border-radius:8px;background:#F0EFED;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#44403C}
+.col{flex:1;min-width:0;display:flex;flex-direction:column}
+.top{min-height:64px;display:flex;align-items:center;gap:24px;padding:0 32px;background:#FFF;border-bottom:1px solid #E7E5E4}
+.ttl{flex:1 1 0;min-width:0}
+.ttl h1{font-size:20px;font-weight:600;letter-spacing:-0.02em;line-height:1.25}
+.meta{font-size:13px;color:#78716C}
+.search{flex:0 1 400px;position:relative;display:flex;align-items:center}
+.search svg{position:absolute;left:12px;color:#78716C}
+.search input{width:100%;height:40px;padding:0 12px 0 40px;border:1px solid #E7E5E4;border-radius:8px;background:#FFF;font-size:14px}
+.search input:focus{outline:2px solid #D4FF00;outline-offset:1px;border-color:#0A0A0A}
+.acts{flex:1 1 0;display:flex;justify-content:flex-end;align-items:center;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:36px;padding:0 14px;border:1px solid #E7E5E4;border-radius:8px;background:#FFF;font-size:13px;font-weight:500;white-space:nowrap}
+.btn:hover{border-color:#0A0A0A}
+.btn.sm{height:32px;padding:0 12px}
+.app .btn.dark{background:#0A0A0A;border-color:#0A0A0A;color:#FFF}
+.icbtn{position:relative;width:36px;height:36px;padding:0;border:0;border-radius:8px;background:transparent;display:flex;align-items:center;justify-content:center}
+.icbtn:hover{background:#FAFAF9}
+.bell{position:absolute;top:8px;right:8px;width:6px;height:6px;border-radius:50%;background:#DC2626}
+.main{width:100%;max-width:1200px;margin:0 auto;padding:32px;display:flex;flex-direction:column;gap:24px}
+.sec{display:flex;flex-direction:column;gap:12px}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.sec h2{font-size:16px;font-weight:600;line-height:1.35}
+.box{background:#FFF;border:1px solid #E7E5E4;border-radius:8px;overflow:hidden}
+.scroll{overflow-x:auto}
+.att{min-width:860px}
+.ar{display:grid;grid-template-columns:200px minmax(0,1fr) 180px 128px 120px;gap:16px;align-items:center;padding:0 16px}
+.thead{height:36px;background:#FAFAF9;border-bottom:1px solid #E7E5E4;font-size:12px;font-weight:500;color:#A8A29E}
+.row{position:relative;height:68px;border-bottom:1px solid #E7E5E4;cursor:pointer}
+.row:last-child{border-bottom:0}
+.row:hover{background:#FAFAF9}
+.st{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:#44403C;white-space:nowrap}
+.dot{width:6px;height:6px;flex:none;border-radius:50%}
+.app .st.bad{color:#B42318;font-weight:600}
+.t15{font-size:15px;font-weight:500}
+.val{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600;white-space:nowrap}
+.time{font-size:12px;color:#44403C}
+.g4,.g5,.g3{display:grid;gap:16px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{min-width:0;background:#FFF;border:1px solid #E7E5E4;border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.card:hover{border-color:#0A0A0A}
+.lab{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;font-weight:500;color:#A8A29E}
+.kpi{font-size:20px;font-weight:600;line-height:1.3}
+.unit{font-size:13px;font-weight:400;color:#78716C}
+.sub{font-size:12px;color:#78716C;display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-height:17px}
+.recon{font-size:12px;color:#78716C}
+.alert{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 16px;border:1px solid #FECACA;border-radius:8px;background:#FEF2F2;font-size:12px;color:#B42318}
+.kv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;font-size:13px;color:#78716C}
+.kv b{color:#0A0A0A;font-weight:600;text-align:right}
+.ch{gap:16px;min-height:232px}
+.ch svg.plot{width:100%;height:128px;display:block}
+.axis{display:flex;justify-content:space-between;font-size:12px;color:#78716C}
+.th3,.r3{display:grid;grid-template-columns:40px minmax(0,1fr) 84px 44px;gap:8px;align-items:center;padding:0 12px}
+.th3 span:nth-child(3),.r3 .vv{text-align:right}
+.bh{display:flex;justify-content:space-between;align-items:center;padding:12px;border-bottom:1px solid #E7E5E4}
+.bh h3{font-size:14px;font-weight:600}
+.who{display:flex;align-items:center;gap:8px;min-width:0}
+.who .av{width:28px;height:28px;font-size:11px}
+.ver{height:32px;width:44px;padding:0;border:1px solid #E7E5E4;border-radius:8px;background:#FFF;font-size:13px;font-weight:500}
+.ver:hover{border-color:#0A0A0A}
+.bottom,.sheet{display:none}
+.veil{position:absolute;inset:0;z-index:5;background:rgba(10,10,10,0.24)}
+.drawer{position:sticky;top:0;margin-left:auto;width:400px;max-width:100%;height:100vh;max-height:760px;background:#FFF;border-left:1px solid #E7E5E4;border-bottom:1px solid #E7E5E4;padding:24px;display:flex;flex-direction:column;gap:16px}
+.dl{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #E7E5E4;font-size:13px;color:#78716C}
+.dl span:last-child{color:#0A0A0A;font-weight:500;text-align:right}
+@container app (max-width:1100px){
+.side{width:72px}
+.logo{padding:0;justify-content:center}
+.logo .full,.navb .lbl,.me .nm{display:none}
+.logo .short{display:inline}
+.navb{justify-content:center;padding:0;height:44px}
+.navb .badge{position:absolute;top:2px;right:2px}
+.me{justify-content:center;padding:16px 0}
+.top{padding:0 24px;gap:16px}
+.date,.btxt{display:none}
+.ttl{flex:0 0 auto}
+.search{flex:1 1 auto}
+.acts{flex:0 0 auto}
+.main{padding:24px}
+.g4,.g5,.g3{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tables{grid-template-columns:minmax(0,1fr)}
+}
+@container app (max-width:600px){
+.side{display:none}
+.top{flex-wrap:wrap;gap:8px;padding:8px 16px 12px}
+.ttl{flex:1 1 0}
+.date{display:block}
+.search{order:3;flex:1 0 100%}
+.search input{height:44px;font-size:16px}
+.acts{gap:4px}
+.main{padding:16px}
+.g4,.g5,.g3{grid-template-columns:minmax(0,1fr)}
+.btn,.btn.sm{height:44px}
+.icbtn{width:44px;height:44px}
+.ver{height:44px}
+.tmin{min-width:440px}
+.bottom{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:sticky;bottom:0;z-index:4;background:#FFF;border-top:1px solid #E7E5E4}
+.bottom .navb{flex-direction:column;justify-content:center;gap:4px;height:64px;font-size:11px;border-radius:0}
+.bottom .navb .lbl{display:block;flex:none}
+.bottom .navb.on::before{left:16px;right:16px;top:0;bottom:auto;width:auto;height:3px}
+.bottom .navb .badge{left:50%;right:auto;top:4px;margin-left:4px}
+.sheet{display:flex;flex-direction:column;gap:4px;position:sticky;bottom:64px;z-index:4;background:#FFF;border-top:1px solid #E7E5E4;padding:8px}
+.sheet .navb{justify-content:flex-start;padding:0 12px;gap:12px}
+.sheet .navb .lbl{display:block}
+.drawer{width:100%;border-left:0}
+}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+</head>
+<body>
+<div class="app" data-canvas-width="1440" data-canvas-height="2440" data-document-role="page" data-label="Desktop 1440">
+<div class="shell">
+<aside class="side" aria-label="Menu principal">
+<div class="sidein">
+<div class="logo"><span class="full">Skilla</span><span class="short">S</span></div>
+<nav class="nav">
+<button type="button" class="navb on" aria-label="Visão Geral"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v9H3zM14 3h7v5h-7zM14 12h7v9h-7zM3 16h7v5H3z"></path></svg><span class="lbl">Visão Geral</span></button>
+<button type="button" class="navb" aria-label="Disputas"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"></path></svg><span class="lbl">Disputas</span><span class="badge num">4</span></button>
+<button type="button" class="navb" aria-label="Financeiro"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v14H3zM3 10h18M16 15h2"></path></svg><span class="lbl">Financeiro</span></button>
+<button type="button" class="navb" aria-label="Utilizadores"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg><span class="lbl">Utilizadores</span></button>
+<button type="button" class="navb" aria-label="Trabalhos e Contratos"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM8 7V4h8v3M3 13h18"></path></svg><span class="lbl">Trabalhos e Contratos</span></button>
+<button type="button" class="navb" aria-label="Moderação"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg><span class="lbl">Moderação</span><span class="badge num">6</span></button>
+<button type="button" class="navb" aria-label="Créditos e Monetização"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3a6 6 0 1 0 0 12A6 6 0 0 0 9 3zM18.1 10.4A6 6 0 1 1 10.4 18"></path></svg><span class="lbl">Créditos e Monetização</span></button>
+<button type="button" class="navb" aria-label="Configurações"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M2 14h4M10 8h4M18 16h4"></path></svg><span class="lbl">Configurações</span></button>
+<button type="button" class="navb" aria-label="Sistema e Auditoria"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg><span class="lbl">Sistema e Auditoria</span></button>
+</nav>
+<div class="me"><div class="av">AD</div><div class="nm"><div style="font-weight:600">Admin</div><div style="font-size:12px;color:#78716C">Administrador Total</div></div></div>
+</div>
+</aside>
+
+<div class="col">
+<header class="top">
+<div class="ttl"><h1>Visão Geral</h1><div class="meta date">Segunda, 12 de Maio</div></div>
+<label class="search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM21 21l-4.3-4.3"></path></svg><input type="search" aria-label="Pesquisar" placeholder="Pesquisar utilizador, contrato, job..."></label>
+<div class="acts">
+<button type="button" class="btn" aria-label="Exportar CSV"><svg class="ic ic16" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"></path></svg><span class="btxt">Exportar CSV</span></button>
+<button type="button" class="icbtn" aria-label="Notificações, há novas"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"></path></svg><span class="bell"></span></button>
+<div class="av">AD</div>
+</div>
+</header>
+
+<main class="main">
+<section class="sec">
+<div><h2>Precisa de atenção</h2><p class="meta">Resolva primeiro o que bloqueia dinheiro ou utilizadores</p></div>
+<div class="box"><div class="scroll"><div class="att">
+<div class="ar thead"><span>Tipo</span><span>Detalhe</span><span>Valor em jogo</span><span>Tempo em aberto</span><span>Ação</span></div>
+<div class="ar row"><span class="st bad"><span class="dot" style="background:#DC2626"></span>Em disputa</span><span style="min-width:0"><span class="t15 ell">#1024 · Logo Skilla</span><span class="meta ell">Nelson Cardoso vs Ana Kiala</span></span><span style="min-width:0"><span class="val num"><svg class="ic ic16" viewBox="0 0 24 24" role="img" aria-label="Retido"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"></path></svg>150.000 Kz</span><span class="meta ell">Em escrow</span></span><span class="time num">5 dias</span><span><button type="button" class="btn sm">Ver disputa</button></span></div>
+<div class="ar row"><span class="st"><span class="dot" style="background:#D97706"></span>Entrega sem resposta</span><span style="min-width:0"><span class="t15 ell">Website para Restaurante</span><span class="meta ell">Cliente ainda não respondeu à entrega</span></span><span style="min-width:0"><span class="val num">320.000 Kz</span><span class="meta ell"></span></span><span class="time num">3 dias</span><span><button type="button" class="btn sm">Ver entrega</button></span></div>
+<div class="ar row"><span class="st"><span class="dot" style="background:#D97706"></span>Prazo ultrapassado</span><span style="min-width:0"><span class="t15 ell">Identidade Visual Barber Shop</span><span class="meta ell">Entrega em atraso</span></span><span style="min-width:0"><span class="val num">85.000 Kz</span><span class="meta ell"></span></span><span class="time num">2 dias</span><span><button type="button" class="btn sm">Ver contrato</button></span></div>
+<div class="ar row"><span class="st"><span class="dot" style="background:#A8A29E"></span>Levantamento pendente</span><span style="min-width:0"><span class="t15 ell">Paulo Manuel</span><span class="meta ell">Pedido de levantamento</span></span><span style="min-width:0"><span class="val num">45.000 Kz</span><span class="meta ell">Aguarda aprovação</span></span><span class="time num">1 dia</span><span><button type="button" class="btn sm">Rever pedido</button></span></div>
+<div class="ar row"><span class="st"><span class="dot" style="background:#A8A29E"></span>Denúncia</span><span style="min-width:0"><span class="t15 ell">Mensagem reportada</span><span class="meta ell">Job #88</span></span><span style="min-width:0"><span class="val num">—</span><span class="meta ell"></span></span><span class="time num">14 h</span><span><button type="button" class="btn sm">Moderar</button></span></div>
+<div class="ar row"><span class="st bad"><span class="dot" style="background:#DC2626"></span>Cron falhou</span><span style="min-width:0"><span class="t15 ell">Expirar jobs</span><span class="meta ell">Falhou às 00:00</span></span><span style="min-width:0"><span class="val num">—</span><span class="meta ell"></span></span><span class="time num">9 h</span><span><button type="button" class="btn sm">Ver registo</button></span></div>
+</div></div></div>
+</section>
+
+<section class="sec">
+<h2>Financeiro - Kz</h2>
+<div class="g4">
+<div class="card"><div class="lab"><span>Total retido em escrow agora</span><svg class="ic ic16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"></path></svg></div><div class="kpi num">850.000 Kz</div><div class="sub num"><span class="dot" style="background:#DC2626"></span>Em risco</div></div>
+<div class="card"><div class="lab"><span>Soma carteiras</span><svg class="ic ic16" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v14H3zM3 10h18M16 15h2"></path></svg></div><div class="kpi num">2.300.000 Kz</div><div class="sub num">Saldo disponível dos utilizadores</div></div>
+<div class="card"><div class="lab"><span>Volume hoje</span><svg class="ic ic16" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg></div><div class="kpi num">120.000 Kz</div><div class="sub num">7 dias 980.000 Kz · 30 dias 5.750.000 Kz</div></div>
+<div class="card"><div class="lab"><span>Receita · Comissões 10%</span><svg class="ic ic16" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5L5 19M6.5 4a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.5 15a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"></path></svg></div><div class="kpi num">420.000 Kz</div><div class="sub num">Sobre contratos liberados</div></div>
+<div class="card"><div class="lab"><span>Receita · Venda de créditos</span><svg class="ic ic16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3a6 6 0 1 0 0 12A6 6 0 0 0 9 3zM18.1 10.4A6 6 0 1 1 10.4 18"></path></svg></div><div class="kpi num">85.000 Kz</div><div class="sub num">Pacotes vendidos</div></div>
+<div class="card"><div class="lab"><span>Receita · Boosts</span><svg class="ic ic16" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9z"></path></svg></div><div class="kpi num">30.000 Kz</div><div class="sub num">Destaques pagos</div></div>
+<div class="card"><div class="lab"><span>Total recargas</span><svg class="ic ic16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M19 12l-7 7-7-7"></path></svg></div><div class="kpi num">3.100.000 Kz</div><div class="sub num">Entradas nas carteiras</div></div>
+<div class="card"><div class="lab"><span>Total levantamentos</span><svg class="ic ic16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg></div><div class="kpi num">610.000 Kz</div><div class="sub num">Reembolsado 95.000 Kz</div></div>
+</div>
+<div class="alert" role="alert"><span class="num"><strong>Reconciliação diverge em 1.195.000 Kz.</strong> Recargas − Levantamentos = 2.490.000 Kz · Saldos carteiras + Escrow retido + Receita = 3.685.000 Kz</span><button type="button" class="btn sm">Rever movimentos</button></div>
+<p class="recon">Recargas − Levantamentos = Saldos carteiras + Escrow retido + Receita</p>
+</section>
+
+<section class="sec">
+<div class="sh"><h2>Créditos</h2><div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn">Ver histórico</button><button type="button" class="btn dark">Atribuir créditos</button></div></div>
+<div class="g5">
+<div class="card"><div class="lab"><span class="ell">Em circulação</span><svg class="ic ic16" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7M21 3v6h-6"></path></svg></div><div class="kpi num">3.450 <span class="unit">créditos</span></div></div>
+<div class="card"><div class="lab"><span class="ell">Comprados</span><svg class="ic ic16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M19 12l-7 7-7-7"></path></svg></div><div class="kpi num">5.200 <span class="unit">créditos</span></div></div>
+<div class="card"><div class="lab"><span class="ell">Atribuídos grátis</span><svg class="ic ic16" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18v4H3zM5 12v9h14v-9M12 8v13M12 8S10 3 7.500 4.500 9 8 12 8zM12 8s2-5 4.500-3.500S15 8 12 8z"></path></svg></div><div class="kpi num">2.500 <span class="unit">créditos</span></div></div>
+<div class="card"><div class="lab"><span class="ell">Gastos em propostas</span><svg class="ic ic16" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"></path></svg></div><div class="kpi num">4.250 <span class="unit">créditos</span></div></div>
+<div class="card"><div class="lab"><span class="ell">Destaques e expirados</span><svg class="ic ic16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2"></path></svg></div><div class="kpi num">580 <span class="unit">créditos</span></div></div>
+</div>
+<div class="alert" role="alert"><span class="num"><strong>Verificação diverge em 580 créditos.</strong> 5.200 + 2.500 − 4.830 = 2.870 créditos · Em circulação regista 3.450 créditos</span><button type="button" class="btn sm">Rever movimentos</button></div>
+<p class="recon">Comprados + Atribuídos − Gastos = Em circulação</p>
+</section>
+
+<section class="sec">
+<h2>Atividade</h2>
+<div class="g3">
+<div class="card"><div class="lab">Utilizadores</div><div class="kpi num">1.240 <span class="unit">totais</span></div><div class="kv num"><span>Novos 7 dias</span><b>85</b><span>Ativos</span><b>410</b><span>Clientes vs Freelancers</span><b>520 / 720</b></div></div>
+<div class="card"><div class="lab">Trabalhos</div><div class="kpi num">275 <span class="unit">no total</span></div><div class="kv num"><span>Rascunho</span><b>30</b><span>Aberto</span><b>120</b><span>Contratado</span><b>85</b><span>Expirado</span><b>40</b></div></div>
+<div class="card"><div class="lab">Propostas</div><div class="kpi num">640</div><div class="kv num"><span>Média por job</span><b>5,3</b></div></div>
+<div class="card"><div class="lab">Contratos</div><div class="kv num" style="gap:8px 12px"><span class="st"><span class="dot" style="background:#16A34A"></span>Ativos</span><b>45</b><span class="st"><span class="dot" style="background:#D97706"></span>Em revisão</span><b>12</b><span class="st bad"><span class="dot" style="background:#DC2626"></span>Em disputa</span><b>4</b><span class="st"><span class="dot" style="background:#A8A29E"></span>Concluídos</span><b>78</b></div></div>
+<div class="card"><div class="lab">Conversão</div><div class="kpi num">22%</div></div>
+<div class="card"><div class="lab">Disputas</div><div class="kpi num">3,1%</div></div>
+</div>
+<div class="g3">
+<div class="card ch"><div class="lab"><span>Registos · 30 dias</span><span class="num">pico 19</span></div>
+<svg class="plot" viewBox="0 0 300 128" preserveAspectRatio="none" role="img" aria-label="Registos diários nos últimos 30 dias, pico de 19">
+<rect x="2" y="64" width="6" height="38.4" fill="#D6D3D1"></rect>
+<rect x="12" y="48" width="6" height="51.2" fill="#D6D3D1"></rect>
+<rect x="22" y="76.8" width="6" height="32.64" fill="#D6D3D1"></rect>
+<rect x="32" y="19.2" width="6" height="69.76" fill="#D6D3D1"></rect>
+<rect x="42" y="35.2" width="6" height="59.52" fill="#D6D3D1"></rect>
+<rect x="52" y="64" width="6" height="38.4" fill="#D6D3D1"></rect>
+<rect x="62" y="57.6" width="6" height="44.8" fill="#D6D3D1"></rect>
+<rect x="72" y="25.6" width="6" height="67.2" fill="#D6D3D1"></rect>
+<rect x="82" y="44.8" width="6" height="53.76" fill="#D6D3D1"></rect>
+<rect x="92" y="51.2" width="6" height="49.92" fill="#D6D3D1"></rect>
+<rect x="102" y="70.4" width="6" height="35.84" fill="#D6D3D1"></rect>
+<rect x="112" y="32" width="6" height="64" fill="#D6D3D1"></rect>
+<rect x="122" y="57.6" width="6" height="44.8" fill="#D6D3D1"></rect>
+<rect x="132" y="44.8" width="6" height="53.76" fill="#D6D3D1"></rect>
+<rect x="142" y="25.6" width="6" height="67.2" fill="#D6D3D1"></rect>
+<rect x="152" y="57.6" width="6" height="44.8" fill="#D6D3D1"></rect>
+<rect x="162" y="19.2" width="6" height="69.76" fill="#D6D3D1"></rect>
+<rect x="172" y="64" width="6" height="38.4" fill="#D6D3D1"></rect>
+<rect x="182" y="70.4" width="6" height="35.84" fill="#D6D3D1"></rect>
+<rect x="192" y="44.8" width="6" height="53.76" fill="#D6D3D1"></rect>
+<rect x="202" y="64" width="6" height="38.4" fill="#D6D3D1"></rect>
+<rect x="212" y="51.2" width="6" height="49.92" fill="#D6D3D1"></rect>
+<rect x="222" y="44.8" width="6" height="53.76" fill="#D6D3D1"></rect>
+<rect x="232" y="32" width="6" height="64" fill="#D6D3D1"></rect>
+<rect x="242" y="57.6" width="6" height="44.8" fill="#D6D3D1"></rect>
+<rect x="252" y="70.4" width="6" height="35.84" fill="#D6D3D1"></rect>
+<rect x="262" y="44.8" width="6" height="53.76" fill="#D6D3D1"></rect>
+<rect x="272" y="44.8" width="6" height="53.76" fill="#D6D3D1"></rect>
+<rect x="282" y="19.2" width="6" height="69.76" fill="#0A0A0A"></rect>
+<rect x="292" y="44.8" width="6" height="53.76" fill="#D6D3D1"></rect>
+</svg><div class="axis"><span>Há 30 dias</span><span>Hoje</span></div></div>
+<div class="card ch"><div class="lab"><span>Volume Kz · 30 dias</span><span class="num">5.750.000 Kz</span></div>
+<svg class="plot" viewBox="0 0 300 128" preserveAspectRatio="none" role="img" aria-label="Volume diário em Kwanzas nos últimos 30 dias">
+<path d="M0 32H300M0 80H300M0 127H300" stroke="#E7E5E4" stroke-width="1" fill="none" vector-effect="non-scaling-stroke"></path>
+<polyline points="0,82 21,74 42,88 63,66 84,72 105,58 126,69 147,52 168,61 189,44 210,56 231,30 252,48 273,38 300,66" fill="none" stroke="#0A0A0A" stroke-width="1.5" vector-effect="non-scaling-stroke"></polyline>
+</svg><div class="axis"><span>Há 30 dias</span><span>Hoje</span></div></div>
+<div class="card ch"><div class="lab"><span>Receita por origem</span></div>
+<div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+<svg viewBox="0 0 100 100" width="112" height="112" role="img" aria-label="Comissões 79%, venda de créditos 16%, boosts 5%" style="flex:none;transform:rotate(-90deg)"><circle cx="50" cy="50" r="40" fill="none" stroke="#16A34A" stroke-width="12" stroke-dasharray="197.3 251.33"></circle><circle cx="50" cy="50" r="40" fill="none" stroke="#0A0A0A" stroke-width="12" stroke-dasharray="39.9 251.33" stroke-dashoffset="-197.3"></circle><circle cx="50" cy="50" r="40" fill="none" stroke="#A8A29E" stroke-width="12" stroke-dasharray="14.1 251.33" stroke-dashoffset="-237.2"></circle></svg>
+<div style="flex:1 1 160px;display:flex;flex-direction:column;gap:8px" class="num">
+<div class="st" style="justify-content:space-between"><span class="st"><span class="dot" style="background:#16A34A"></span>Comissões</span><span>420.000 Kz</span></div>
+<div class="st" style="justify-content:space-between"><span class="st"><span class="dot" style="background:#0A0A0A"></span>Créditos</span><span>85.000 Kz</span></div>
+<div class="st" style="justify-content:space-between"><span class="st"><span class="dot" style="background:#A8A29E"></span>Boosts</span><span>30.000 Kz</span></div>
+</div>
+</div>
+<div class="axis num"><span>Receita total</span><span>535.000 Kz</span></div></div>
+</div>
+</section>
+
+<section class="sec">
+<h2>Recentes</h2>
+<div class="g3 tables">
+<div class="box">
+<div class="bh"><h3>Últimas disputas</h3><button type="button" class="btn sm">Ver tudo</button></div>
+<div class="scroll"><div class="tmin">
+<div class="th3 thead"><span>Data</span><span>Detalhe · Estado</span><span>Valor</span><span></span></div>
+<div class="r3 row"><span class="time num">12/05</span><span class="who"><span class="av">AK</span><span style="min-width:0"><span class="ell" style="font-size:14px;font-weight:500">#1024 Logo Skilla</span><span class="st bad"><span class="dot" style="background:#DC2626"></span>Em disputa</span></span></span><span class="vv num" style="font-size:13px;font-weight:600">150.000 Kz</span><button type="button" class="ver" aria-label="Ver #1024 Logo Skilla">Ver</button></div>
+<div class="r3 row"><span class="time num">10/05</span><span class="who"><span class="av">NC</span><span style="min-width:0"><span class="ell" style="font-size:14px;font-weight:500">#1017 App de entregas</span><span class="st bad"><span class="dot" style="background:#DC2626"></span>Em disputa</span></span></span><span class="vv num" style="font-size:13px;font-weight:600">240.000 Kz</span><button type="button" class="ver" aria-label="Ver #1017 App de entregas">Ver</button></div>
+<div class="r3 row"><span class="time num">08/05</span><span class="who"><span class="av">PM</span><span style="min-width:0"><span class="ell" style="font-size:14px;font-weight:500">#1009 Vídeo promocional</span><span class="st"><span class="dot" style="background:#D97706"></span>Em revisão</span></span></span><span class="vv num" style="font-size:13px;font-weight:600">60.000 Kz</span><button type="button" class="ver" aria-label="Ver #1009 Vídeo promocional">Ver</button></div>
+<div class="r3 row"><span class="time num">03/05</span><span class="who"><span class="av">LD</span><span style="min-width:0"><span class="ell" style="font-size:14px;font-weight:500">#0998 Tradução</span><span class="st"><span class="dot" style="background:#A8A29E"></span>Concluído</span></span></span><span class="vv num" style="font-size:13px;font-weight:600">25.000 Kz</span><button type="button" class="ver" aria-label="Ver #0998 Tradução">Ver</button></div>
+</div></div>
+</div>
+<div class="box">
+<div class="bh"><h3>Últimas transações</h3><button type="button" class="btn sm">Ver tudo</button></div>
+<div class="scroll"><div class="tmin">
+<div class="th3 thead"><span>Data</span><span>Detalhe · Estado</span><span>Valor</span><span></span></div>
+<div class="r3 row"><span class="time num">12/05</span><span class="who"><span style="min-width:0"><span class="ell" style="font-size:14px;font-weight:500">Website Restaurante</span><span class="st"><span class="dot" style="background:#D97706"></span>Escrow retido</span></span></span><span class="vv num" style="font-size:13px;font-weight:600">320.000 Kz</span><button type="button" class="ver" aria-label="Ver Website Restaurante">Ver</button></div>
+<div class="r3 row"><span class="time num">12/05</span><span class="who"><span style="min-width:0"><span class="ell" style="font-size:14px;font-weight:500">Catálogo digital</span><span class="st"><span class="dot" style="background:#16A34A"></span>Liberado</span></span></span><span class="vv num" style="font-size:13px;font-weight:600">90.000 Kz</span><button type="button" class="ver" aria-label="Ver Catálogo digital">Ver</button></div>
+<div class="r3 row"><span class="time num">11/05</span><span class="who"><span style="min-width:0"><span class="ell" style="font-size:14px;font-weight:500">Barber Shop</span><span class="st"><span class="dot" style="background:#D97706"></span>Escrow retido</span></span></span><span class="vv num" style="font-size:13px;font-weight:600">85.000 Kz</span><button type="button" class="ver" aria-label="Ver Barber Shop">Ver</button></div>
+<div class="r3 row"><span class="time num">10/05</span><span class="who"><span style="min-width:0"><span class="ell" style="font-size:14px;font-weight:500">Fotografia de produto</span><span class="st"><span class="dot" style="background:#A8A29E"></span>Devolvido</span></span></span><span class="vv num" style="font-size:13px;font-weight:600">40.000 Kz</span><button type="button" class="ver" aria-label="Ver Fotografia de produto">Ver</button></div>
+</div></div>
+</div>
+<div class="box">
+<div class="bh"><h3>Últimos utilizadores</h3><button type="button" class="btn sm">Ver tudo</button></div>
+<div class="scroll"><div class="tmin">
+<div class="th3 thead"><span>Data</span><span>Detalhe · Estado</span><span>Saldo</span><span></span></div>
+<div class="r3 row"><span class="time num">12/05</span><span class="who"><span class="av">AK</span><span style="min-width:0"><span class="ell" style="font-size:14px;font-weight:500">Ana Kiala</span><span class="st"><span class="dot" style="background:#A8A29E"></span>Freelancer</span></span></span><span class="vv num" style="font-size:13px;font-weight:600">35.000 Kz</span><button type="button" class="ver" aria-label="Ver Ana Kiala">Ver</button></div>
+<div class="r3 row"><span class="time num">12/05</span><span class="who"><span class="av">NC</span><span style="min-width:0"><span class="ell" style="font-size:14px;font-weight:500">Nelson Cardoso</span><span class="st"><span class="dot" style="background:#A8A29E"></span>Cliente</span></span></span><span class="vv num" style="font-size:13px;font-weight:600">12.000 Kz</span><button type="button" class="ver" aria-label="Ver Nelson Cardoso">Ver</button></div>
+<div class="r3 row"><span class="time num">11/05</span><span class="who"><span class="av">PM</span><span style="min-width:0"><span class="ell" style="font-size:14px;font-weight:500">Paulo Manuel</span><span class="st"><span class="dot" style="background:#A8A29E"></span>Freelancer</span></span></span><span class="vv num" style="font-size:13px;font-weight:600">45.000 Kz</span><button type="button" class="ver" aria-label="Ver Paulo Manuel">Ver</button></div>
+<div class="r3 row"><span class="time num">11/05</span><span class="who"><span class="av">LD</span><span style="min-width:0"><span class="ell" style="font-size:14px;font-weight:500">Luísa Domingos</span><span class="st"><span class="dot" style="background:#A8A29E"></span>Cliente</span></span></span><span class="vv num" style="font-size:13px;font-weight:600">0 Kz</span><button type="button" class="ver" aria-label="Ver Luísa Domingos">Ver</button></div>
+</div></div>
+</div>
+</div>
+</section>
+</main>
+
+<nav class="bottom" aria-label="Navegação inferior">
+<button type="button" class="navb on" aria-label="Visão Geral"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v9H3zM14 3h7v5h-7zM14 12h7v9h-7zM3 16h7v5H3z"></path></svg><span class="lbl">Visão Geral</span></button>
+<button type="button" class="navb" aria-label="Disputas"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"></path></svg><span class="lbl">Disputas</span><span class="badge num">4</span></button>
+<button type="button" class="navb" aria-label="Financeiro"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v14H3zM3 10h18M16 15h2"></path></svg><span class="lbl">Financeiro</span></button>
+<button type="button" class="navb" aria-label="Moderação"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg><span class="lbl">Moderação</span><span class="badge num">6</span></button>
+<button type="button" class="navb" aria-label="Mais"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg><span class="lbl">Mais</span></button>
+</nav>
+</div>
+</div>
+</body>
+</html>
