@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-
 <html class="dark" lang="pt-AO">
 
 <head>
+    
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>SKILLA | A Maior Rede de Freelancers de Angola</title>
@@ -10,7 +10,6 @@
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900;family=Inter:wght@300;400;500;600;700;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1;display=swap" rel="stylesheet"/>
@@ -161,7 +160,7 @@
             "fontSize": {
                 "headline-md": ["48px", {"lineHeight": "120%", "fontWeight": "600"}],
                 "display-lg": ["64px", {"lineHeight": "110%", "letterSpacing": "-0.02em", "fontWeight": "700"}],
-                "display-xl": ["96px", {"lineHeight": "100%", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                "display-xl": ["60px", {"lineHeight": "100%", "letterSpacing": "-0.04em", "fontWeight": "700"}],
                 "body-md": ["16px", {"lineHeight": "160%", "fontWeight": "400"}],
                 "label-caps": ["14px", {"lineHeight": "100%", "fontWeight": "700"}],
                 "body-lg": ["20px", {"lineHeight": "160%", "fontWeight": "400"}],
@@ -214,8 +213,8 @@
 <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 <div class="lg:col-span-7 z-10">
 <h1 class="font-display-xl text-display-xl uppercase mb-8 leading-none">
-                    POTENCIALIZE <span class="block">O SEU NEGÓCIO</span> <span class="text-primary-container italic">COM TALENTO</span> ANGOLANO.
-                </h1>
+    POTENCIALIZE <span class="block">O SEU NEGÓCIO</span> <span class="text-primary-container italic">COM FREELANCE</span> ANGOLANO.
+</h1>
 <p class="font-body-lg text-body-lg mb-12 max-w-2xl text-on-secondary-container">
                     A plataforma líder em Angola para conectar empresas aos melhores freelancers do mercado digital. Qualidade, rapidez e pagamentos seguros.
                 </p>
@@ -304,32 +303,36 @@
 <div class="max-w-7xl mx-auto">
 <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
 <div class="relative bg-slate-950 p-10 rounded-3xl group hover:-translate-y-2 transition-all">
-<div class="absolute -top-6 -left-6 w-16 h-16 bg-primary-container text-white font-display-lg flex items-center justify-center rounded-full border-4 border-secondary-container">1</div>
-<div class="text-4xl mb-6">🎨</div>
+<div class="absolute -top-6 -left-6 w-16 h-16 bg-primary-container text-white flex items-center justify-center rounded-full border-4 border-secondary-container">
+    <i class="fa-solid fa-palette text-[22px]"></i>
+</div>
 <h3 class="text-2xl font-bold text-white mb-2">Design Gráfico</h3>
 <p class="text-slate-400">Logos, branding e artes para redes sociais.</p>
 <div class="mt-6 font-bold text-secondary-fixed">142 trabalhos ativos</div>
 <i class="fa-solid fa-arrow-up-right-from-square absolute top-6 right-6 text-slate-600 group-hover:text-secondary-fixed group-hover:translate-x-1 group-hover:-translate-y-1 transition-all"></i>
 </div>
 <div class="relative bg-slate-950 p-10 rounded-3xl group hover:-translate-y-2 transition-all">
-<div class="absolute -top-6 -left-6 w-16 h-16 bg-primary-container text-white font-display-lg flex items-center justify-center rounded-full border-4 border-secondary-container">2</div>
-<div class="text-4xl mb-6">💻</div>
+<div class="absolute -top-6 -left-6 w-16 h-16 bg-primary-container text-white flex items-center justify-center rounded-full border-4 border-secondary-container">
+    <i class="fa-solid fa-code text-[22px]"></i>
+</div>
 <h3 class="text-2xl font-bold text-white mb-2">Web Dev</h3>
 <p class="text-slate-400">Landing pages, e-commerce e sites corporativos.</p>
 <div class="mt-6 font-bold text-secondary-fixed">89 trabalhos ativos</div>
 <i class="fa-solid fa-arrow-up-right-from-square material-symbols-outlined absolute top-6 right-6 text-slate-600 group-hover:text-secondary-fixed transition-all"></i>
 </div>
 <div class="relative bg-slate-950 p-10 rounded-3xl group hover:-translate-y-2 transition-all">
-<div class="absolute -top-6 -left-6 w-16 h-16 bg-primary-container text-white font-display-lg flex items-center justify-center rounded-full border-4 border-secondary-container">3</div>
-<div class="text-4xl mb-6">📱</div>
+<div class="absolute -top-6 -left-6 w-16 h-16 bg-primary-container text-white flex items-center justify-center rounded-full border-4 border-secondary-container">
+    <i class="fa-solid fa-mobile-screen text-[22px]"></i>
+</div>
 <h3 class="text-2xl font-bold text-white mb-2">Mobile Apps</h3>
 <p class="text-slate-400">Apps nativos para iOS e Android em Luanda.</p>
 <div class="mt-6 font-bold text-secondary-fixed">34 trabalhos ativos</div>
 <i class="fa-solid fa-arrow-up-right-from-square material-symbols-outlined absolute top-6 right-6 text-slate-600 group-hover:text-secondary-fixed transition-all"></i>
 </div>
 <div class="relative bg-slate-950 p-10 rounded-3xl group hover:-translate-y-2 transition-all">
-<div class="absolute -top-6 -left-6 w-16 h-16 bg-primary-container text-white font-display-lg flex items-center justify-center rounded-full border-4 border-secondary-container">4</div>
-<div class="text-4xl mb-6">📈</div>
+<div class="absolute -top-6 -left-6 w-16 h-16 bg-primary-container text-white flex items-center justify-center rounded-full border-4 border-secondary-container">
+    <i class="fa-solid fa-chart-line text-[22px]"></i>
+</div>
 <h3 class="text-2xl font-bold text-white mb-2">Marketing Digital</h3>
 <p class="text-slate-400">Gestão de tráfego pago e estratégia de vendas.</p>
 <div class="mt-6 font-bold text-secondary-fixed">212 trabalhos ativos</div>
@@ -337,8 +340,9 @@
 </div>
 
 <div class="relative bg-slate-950 p-10 rounded-3xl group hover:-translate-y-2 transition-all">
-<div class="absolute -top-6 -left-6 w-16 h-16 bg-primary-container text-white font-display-lg flex items-center justify-center rounded-full border-4 border-secondary-container">5</div>
-<div class="text-4xl mb-6">🎥</div>
+<div class="absolute -top-6 -left-6 w-16 h-16 bg-primary-container text-white flex items-center justify-center rounded-full border-4 border-secondary-container">
+    <i class="fa-solid fa-video text-[22px]"></i>
+</div>
 <h3 class="text-2xl font-bold text-white mb-2">Edição Vídeo</h3>
 <p class="text-slate-400">Reels, YouTube e vídeos institucionais.</p>
 <div class="mt-6 font-bold text-secondary-fixed">77 trabalhos ativos</div>
@@ -346,8 +350,9 @@
 </div>
 
 <div class="relative bg-slate-950 p-10 rounded-3xl group hover:-translate-y-2 transition-all">
-<div class="absolute -top-6 -left-6 w-16 h-16 bg-primary-container text-white font-display-lg flex items-center justify-center rounded-full border-4 border-secondary-container">6</div>
-<div class="text-4xl mb-6">✍️</div>
+<div class="absolute -top-6 -left-6 w-16 h-16 bg-primary-container text-white flex items-center justify-center rounded-full border-4 border-secondary-container">
+    <i class="fa-solid fa-pen text-[22px]"></i>
+</div>
 <h3 class="text-2xl font-bold text-white mb-2">Copywriting</h3>
 <p class="text-slate-400">Textos persuasivos que vendem em Kwanza.</p>
 <div class="mt-6 font-bold text-secondary-fixed">56 trabalhos ativos</div>

@@ -29,6 +29,9 @@ Route::get('/login', fn () => view('registar.tela_login'))
     ->middleware(['guest', 'no-cache'])
     ->name('login');
 
+Route::get('/privado/admin', fn () => view('admin.tela_admin_redesenhar'))
+    ->name('privado.admin');
+
 Route::get('/registar/cliente', fn () => view('registar.cliente'))
     ->name('registar.cliente');
 
